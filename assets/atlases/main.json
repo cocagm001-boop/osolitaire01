@@ -1,0 +1,692 @@
+{
+  "textures": [
+    {
+      "image": "main.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 497,
+        "h": 1184
+      },
+      "scale": 1,
+      "frames": [
+        {
+          "filename": "clubs_card",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 172,
+            "h": 236
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 172,
+            "h": 236
+          },
+          "frame": {
+            "x": 1,
+            "y": 1,
+            "w": 172,
+            "h": 236
+          }
+        },
+        {
+          "filename": "diamonds_card",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 172,
+            "h": 236
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 172,
+            "h": 236
+          },
+          "frame": {
+            "x": 1,
+            "y": 239,
+            "w": 172,
+            "h": 236
+          }
+        },
+        {
+          "filename": "google_card",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 172,
+            "h": 236
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 172,
+            "h": 236
+          },
+          "frame": {
+            "x": 175,
+            "y": 1,
+            "w": 172,
+            "h": 236
+          }
+        },
+        {
+          "filename": "dark_jack",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 172,
+            "h": 151
+          },
+          "spriteSourceSize": {
+            "x": 13,
+            "y": 0,
+            "w": 147,
+            "h": 151
+          },
+          "frame": {
+            "x": 349,
+            "y": 1,
+            "w": 147,
+            "h": 151
+          }
+        },
+        {
+          "filename": "hearts_card",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 172,
+            "h": 236
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 172,
+            "h": 236
+          },
+          "frame": {
+            "x": 1,
+            "y": 477,
+            "w": 172,
+            "h": 236
+          }
+        },
+        {
+          "filename": "refresh_card_deck",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 172,
+            "h": 236
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 172,
+            "h": 236
+          },
+          "frame": {
+            "x": 175,
+            "y": 239,
+            "w": 172,
+            "h": 236
+          }
+        },
+        {
+          "filename": "light_jack",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 172,
+            "h": 151
+          },
+          "spriteSourceSize": {
+            "x": 13,
+            "y": 0,
+            "w": 147,
+            "h": 151
+          },
+          "frame": {
+            "x": 349,
+            "y": 154,
+            "w": 147,
+            "h": 151
+          }
+        },
+        {
+          "filename": "spades_card",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 172,
+            "h": 236
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 172,
+            "h": 236
+          },
+          "frame": {
+            "x": 1,
+            "y": 715,
+            "w": 172,
+            "h": 236
+          }
+        },
+        {
+          "filename": "white_card",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 172,
+            "h": 236
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 172,
+            "h": 236
+          },
+          "frame": {
+            "x": 175,
+            "y": 477,
+            "w": 172,
+            "h": 236
+          }
+        },
+        {
+          "filename": "dark_queen",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 172,
+            "h": 151
+          },
+          "spriteSourceSize": {
+            "x": 4,
+            "y": 0,
+            "w": 165,
+            "h": 151
+          },
+          "frame": {
+            "x": 1,
+            "y": 953,
+            "w": 165,
+            "h": 151
+          }
+        },
+        {
+          "filename": "ribbon",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 280,
+            "h": 77
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 280,
+            "h": 77
+          },
+          "frame": {
+            "x": 1,
+            "y": 1106,
+            "w": 280,
+            "h": 77
+          }
+        },
+        {
+          "filename": "light_queen",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 172,
+            "h": 151
+          },
+          "spriteSourceSize": {
+            "x": 4,
+            "y": 0,
+            "w": 165,
+            "h": 151
+          },
+          "frame": {
+            "x": 175,
+            "y": 715,
+            "w": 165,
+            "h": 151
+          }
+        },
+        {
+          "filename": "dark_king",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 172,
+            "h": 151
+          },
+          "spriteSourceSize": {
+            "x": 14,
+            "y": 0,
+            "w": 144,
+            "h": 151
+          },
+          "frame": {
+            "x": 349,
+            "y": 307,
+            "w": 144,
+            "h": 151
+          }
+        },
+        {
+          "filename": "light_king",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 172,
+            "h": 151
+          },
+          "spriteSourceSize": {
+            "x": 15,
+            "y": 0,
+            "w": 143,
+            "h": 151
+          },
+          "frame": {
+            "x": 349,
+            "y": 460,
+            "w": 143,
+            "h": 151
+          }
+        },
+        {
+          "filename": "diamonds_big",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 148,
+            "h": 141
+          },
+          "spriteSourceSize": {
+            "x": 8,
+            "y": 10,
+            "w": 133,
+            "h": 131
+          },
+          "frame": {
+            "x": 349,
+            "y": 613,
+            "w": 133,
+            "h": 131
+          }
+        },
+        {
+          "filename": "hearts_big",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 148,
+            "h": 141
+          },
+          "spriteSourceSize": {
+            "x": 8,
+            "y": 12,
+            "w": 132,
+            "h": 129
+          },
+          "frame": {
+            "x": 342,
+            "y": 746,
+            "w": 132,
+            "h": 129
+          }
+        },
+        {
+          "filename": "clubs_big",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 148,
+            "h": 141
+          },
+          "spriteSourceSize": {
+            "x": 9,
+            "y": 7,
+            "w": 130,
+            "h": 132
+          },
+          "frame": {
+            "x": 175,
+            "y": 868,
+            "w": 130,
+            "h": 132
+          }
+        },
+        {
+          "filename": "spades_big",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 148,
+            "h": 141
+          },
+          "spriteSourceSize": {
+            "x": 10,
+            "y": 7,
+            "w": 128,
+            "h": 132
+          },
+          "frame": {
+            "x": 307,
+            "y": 877,
+            "w": 128,
+            "h": 132
+          }
+        },
+        {
+          "filename": "facebook_logo",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 96,
+            "h": 96
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 96,
+            "h": 96
+          },
+          "frame": {
+            "x": 168,
+            "y": 1002,
+            "w": 96,
+            "h": 96
+          }
+        },
+        {
+          "filename": "clubs_small",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 50,
+            "h": 50
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 50,
+            "h": 50
+          },
+          "frame": {
+            "x": 437,
+            "y": 877,
+            "w": 50,
+            "h": 50
+          }
+        },
+        {
+          "filename": "diamonds_small",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 50,
+            "h": 50
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 50,
+            "h": 50
+          },
+          "frame": {
+            "x": 437,
+            "y": 929,
+            "w": 50,
+            "h": 50
+          }
+        },
+        {
+          "filename": "hearts_small",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 50,
+            "h": 50
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 50,
+            "h": 50
+          },
+          "frame": {
+            "x": 437,
+            "y": 981,
+            "w": 50,
+            "h": 50
+          }
+        },
+        {
+          "filename": "google_logo",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 96,
+            "h": 96
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 96,
+            "h": 96
+          },
+          "frame": {
+            "x": 283,
+            "y": 1011,
+            "w": 96,
+            "h": 96
+          }
+        },
+        {
+          "filename": "twitter_logo",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 96,
+            "h": 96
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 96,
+            "h": 96
+          },
+          "frame": {
+            "x": 381,
+            "y": 1033,
+            "w": 96,
+            "h": 96
+          }
+        },
+        {
+          "filename": "spades_small",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 50,
+            "h": 50
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 50,
+            "h": 50
+          },
+          "frame": {
+            "x": 283,
+            "y": 1109,
+            "w": 50,
+            "h": 50
+          }
+        },
+        {
+          "filename": "close",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 50,
+            "h": 50
+          },
+          "spriteSourceSize": {
+            "x": 5,
+            "y": 5,
+            "w": 40,
+            "h": 40
+          },
+          "frame": {
+            "x": 335,
+            "y": 1109,
+            "w": 40,
+            "h": 40
+          }
+        },
+        {
+          "filename": "volume_on",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 24,
+            "h": 24
+          },
+          "spriteSourceSize": {
+            "x": 2,
+            "y": 2,
+            "w": 20,
+            "h": 20
+          },
+          "frame": {
+            "x": 381,
+            "y": 1011,
+            "w": 20,
+            "h": 20
+          }
+        },
+        {
+          "filename": "star",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 24,
+            "h": 24
+          },
+          "spriteSourceSize": {
+            "x": 1,
+            "y": 2,
+            "w": 22,
+            "h": 21
+          },
+          "frame": {
+            "x": 283,
+            "y": 1161,
+            "w": 22,
+            "h": 21
+          }
+        },
+        {
+          "filename": "hint",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 24,
+            "h": 24
+          },
+          "spriteSourceSize": {
+            "x": 1,
+            "y": 2,
+            "w": 22,
+            "h": 21
+          },
+          "frame": {
+            "x": 305,
+            "y": 1161,
+            "w": 22,
+            "h": 21
+          }
+        },
+        {
+          "filename": "volume_off",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 24,
+            "h": 24
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 1,
+            "w": 23,
+            "h": 23
+          },
+          "frame": {
+            "x": 377,
+            "y": 1131,
+            "w": 23,
+            "h": 23
+          }
+        },
+        {
+          "filename": "undo",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 24,
+            "h": 24
+          },
+          "spriteSourceSize": {
+            "x": 1,
+            "y": 6,
+            "w": 23,
+            "h": 11
+          },
+          "frame": {
+            "x": 403,
+            "y": 1011,
+            "w": 23,
+            "h": 11
+          }
+        },
+        {
+          "filename": "menu",
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 34,
+            "h": 24
+          },
+          "spriteSourceSize": {
+            "x": 4,
+            "y": 6,
+            "w": 25,
+            "h": 12
+          },
+          "frame": {
+            "x": 0,
+            "y": 1184,
+            "w": 25,
+            "h": 12
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "app": "https://www.codeandweb.com/texturepacker",
+    "version": "3.0",
+    "smartupdate": "$TexturePacker:SmartUpdate:323529558b021648d19c6b4e3dce9938:118aa038f28f5766ab593c04621a3a8d:03f91ab73e0f4667800419161e658c40$"
+  }
+}

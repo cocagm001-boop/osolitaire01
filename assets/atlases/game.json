@@ -1,0 +1,104 @@
+{
+	"textures": [
+		{
+			"image": "game.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 393,
+				"h": 86
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "particles/03",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 97,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 97,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 97,
+						"h": 84
+					}
+				},
+				{
+					"filename": "particles/02",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 78,
+						"h": 78
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 78,
+						"h": 78
+					},
+					"frame": {
+						"x": 100,
+						"y": 1,
+						"w": 78,
+						"h": 78
+					}
+				},
+				{
+					"filename": "particles/04",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 78,
+						"h": 78
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 78,
+						"h": 78
+					},
+					"frame": {
+						"x": 180,
+						"y": 1,
+						"w": 78,
+						"h": 78
+					}
+				},
+				{
+					"filename": "particles/01",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 132,
+						"h": 49
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 132,
+						"h": 49
+					},
+					"frame": {
+						"x": 260,
+						"y": 1,
+						"w": 132,
+						"h": 49
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:e1ba315d04908eba29d48af6be7ef29c:dab8d66d858043f74fbf40190af36cfb:fc2835210f98bae8e8c1b7f0a84c9321$"
+	}
+}
